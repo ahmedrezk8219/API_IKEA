@@ -1,0 +1,5000 @@
+[
+  {
+    "id": "60561248",
+    "name": "STORKLINTA",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 249.99,
+      "formattedPrice": "$249.99"
+    },
+    "rating": {
+      "average": 4.1,
+      "count": 234
+    },
+    "details": {
+      "itemMeasureReferenceText": "55 1/8x18 7/8x29 1/2 \"",
+      "designText": "white/anchor/unlock function",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "40559289",
+    "name": "STORKLINTA",
+    "typeName": "4-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 179.99,
+      "formattedPrice": "$179.99"
+    },
+    "rating": {
+      "average": 4,
+      "count": 136
+    },
+    "details": {
+      "itemMeasureReferenceText": "27 1/2x18 7/8x38 5/8 \"",
+      "designText": "white/anchor/unlock function",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "70559278",
+    "name": "STORKLINTA",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 249.99,
+      "formattedPrice": "$249.99"
+    },
+    "rating": {
+      "average": 4,
+      "count": 100
+    },
+    "details": {
+      "itemMeasureReferenceText": "27 1/2x18 7/8x47 1/4 \"",
+      "designText": "dark brown/oak effect anchor/unlock function",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "80522393",
+    "name": "STOREMOLLA",
+    "typeName": "8-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 599.99,
+      "formattedPrice": "$599.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 203
+    },
+    "details": {
+      "itemMeasureReferenceText": "67 3/8x19 5/8x35 7/8 \"",
+      "designText": "light grey-beige stained",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "00582164",
+    "name": "RAST",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 129.99,
+      "formattedPrice": "$129.99"
+    },
+    "rating": {
+      "average": 2.6,
+      "count": 138
+    },
+    "details": {
+      "itemMeasureReferenceText": "48 7/8x26 3/4 \"",
+      "designText": "pine",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "00559291",
+    "name": "STORKLINTA",
+    "typeName": "3-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 129.99,
+      "formattedPrice": "$129.99"
+    },
+    "rating": {
+      "average": 3.9,
+      "count": 165
+    },
+    "details": {
+      "itemMeasureReferenceText": "27 1/2x18 7/8x29 1/2 \"",
+      "designText": "white/anchor/unlock function",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "10576191",
+    "name": "HEMNES",
+    "typeName": "8-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 449.99,
+      "formattedPrice": "$449.99"
+    },
+    "rating": {
+      "average": 4,
+      "count": 77
+    },
+    "details": {
+      "itemMeasureReferenceText": "63x37 3/4 \"",
+      "designText": "white stain",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "70582165",
+    "name": "RAST",
+    "typeName": "3-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 59.99,
+      "formattedPrice": "$59.99"
+    },
+    "rating": {
+      "average": 3.3,
+      "count": 82
+    },
+    "details": {
+      "itemMeasureReferenceText": "24 3/8x26 3/4 \"",
+      "designText": "pine",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "40593839",
+    "name": "RÅDMANSÖ",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 349.99,
+      "formattedPrice": "$349.99"
+    },
+    "rating": {
+      "average": 4.1,
+      "count": 76
+    },
+    "details": {
+      "itemMeasureReferenceText": "62 5/8x18 7/8x31 7/8 \"",
+      "designText": "brown walnut effect",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "80559287",
+    "name": "STORKLINTA",
+    "typeName": "5-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 199.99,
+      "formattedPrice": "$199.99"
+    },
+    "rating": {
+      "average": 4,
+      "count": 73
+    },
+    "details": {
+      "itemMeasureReferenceText": "15 3/4x18 7/8x47 1/4 \"",
+      "designText": "dark brown/oak effect anchor/unlock function",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "00590395",
+    "name": "GULLABERG",
+    "typeName": "8-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 379.99,
+      "formattedPrice": "$379.99"
+    },
+    "rating": {
+      "average": 3.5,
+      "count": 68
+    },
+    "details": {
+      "itemMeasureReferenceText": "66 1/8x18 7/8x39 3/8 \"",
+      "designText": "white/anchor/unlock function",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "70574245",
+    "name": "BRIMNES",
+    "typeName": "4-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 229.99,
+      "formattedPrice": "$229.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 995
+    },
+    "details": {
+      "itemMeasureReferenceText": "30 3/4x18 1/8x48 7/8 \"",
+      "designText": "black",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "90559296",
+    "name": "STORKLINTA",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 79.99,
+      "formattedPrice": "$79.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 58
+    },
+    "details": {
+      "itemMeasureReferenceText": "19 5/8x18 7/8x20 7/8 \"",
+      "designText": "white/with 2 drawers",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "20581535",
+    "name": "HAUGA",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 279.99,
+      "formattedPrice": "$279.99"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 33
+    },
+    "details": {
+      "itemMeasureReferenceText": "54 3/8x18 1/8x33 1/8 \"",
+      "designText": "gray",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "70561672",
+    "name": "KILBERGET",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 249.99,
+      "formattedPrice": "$249.99"
+    },
+    "rating": {
+      "average": 3.7,
+      "count": 50
+    },
+    "details": {
+      "itemMeasureReferenceText": "56 3/4x30 3/4 \"",
+      "designText": "white/anchor/unlock function",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "30490115",
+    "name": "VIHALS",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 279.99,
+      "formattedPrice": "$279.99"
+    },
+    "rating": {
+      "average": 4.3,
+      "count": 65
+    },
+    "details": {
+      "itemMeasureReferenceText": "55 1/8x18 1/2x29 1/2 \"",
+      "designText": "white/anchor/unlock function",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "10561769",
+    "name": "GULLABERG",
+    "typeName": "3-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 199.99,
+      "formattedPrice": "$199.99"
+    },
+    "rating": {
+      "average": 4.4,
+      "count": 45
+    },
+    "details": {
+      "itemMeasureReferenceText": "39x18 7/8x39 3/8 \"",
+      "designText": "white/anchor/unlock function",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "50561668",
+    "name": "KILBERGET",
+    "typeName": "3-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 129.99,
+      "formattedPrice": "$129.99"
+    },
+    "rating": {
+      "average": 4,
+      "count": 38
+    },
+    "details": {
+      "itemMeasureReferenceText": "33 7/8x30 3/4 \"",
+      "designText": "white/anchor/unlock function",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "00576196",
+    "name": "HEMNES",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 399.99,
+      "formattedPrice": "$399.99"
+    },
+    "rating": {
+      "average": 3.9,
+      "count": 43
+    },
+    "details": {
+      "itemMeasureReferenceText": "42 1/2x51 5/8 \"",
+      "designText": "white stain",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "90483249",
+    "name": "VIHALS",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 249.99,
+      "formattedPrice": "$249.99"
+    },
+    "rating": {
+      "average": 4.4,
+      "count": 127
+    },
+    "details": {
+      "itemMeasureReferenceText": "27 1/2x18 1/2x47 1/4 \"",
+      "designText": "white/anchor/unlock function",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "50572836",
+    "name": "SONGESAND",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 299.99,
+      "formattedPrice": "$299.99"
+    },
+    "rating": {
+      "average": 2.5,
+      "count": 100
+    },
+    "details": {
+      "itemMeasureReferenceText": "63 3/8x32 1/4 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "s99297144",
+    "name": "JONAXEL",
+    "typeName": "Storage combination",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 49.99,
+      "formattedPrice": "$49.99"
+    },
+    "rating": {
+      "average": 4.4,
+      "count": 209
+    },
+    "details": {
+      "itemMeasureReferenceText": "19 5/8x20 1/8x27 1/2 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Storage solution systems",
+        "key": "46052"
+      },
+      {
+        "name": "JONAXEL system",
+        "key": "45730"
+      },
+      {
+        "name": "JONAXEL combinations",
+        "key": "45732"
+      }
+    ]
+  },
+  {
+    "id": "30572837",
+    "name": "SONGESAND",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 279.99,
+      "formattedPrice": "$279.99"
+    },
+    "rating": {
+      "average": 2.7,
+      "count": 93
+    },
+    "details": {
+      "itemMeasureReferenceText": "32 1/4x49 5/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "s89297130",
+    "name": "JONAXEL",
+    "typeName": "Storage combination",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 29.99,
+      "formattedPrice": "$29.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 124
+    },
+    "details": {
+      "itemMeasureReferenceText": "9 7/8x20 1/8x27 1/2 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Storage solution systems",
+        "key": "46052"
+      },
+      {
+        "name": "JONAXEL system",
+        "key": "45730"
+      },
+      {
+        "name": "JONAXEL combinations",
+        "key": "45732"
+      }
+    ]
+  },
+  {
+    "id": "70589869",
+    "name": "TARVA",
+    "typeName": "5-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 249.99,
+      "formattedPrice": "$249.99"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "details": {
+      "itemMeasureReferenceText": "29 7/8x50 \"",
+      "designText": "pine",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "60483241",
+    "name": "VIHALS",
+    "typeName": "4-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 199.99,
+      "formattedPrice": "$199.99"
+    },
+    "rating": {
+      "average": 4.4,
+      "count": 139
+    },
+    "details": {
+      "itemMeasureReferenceText": "27 1/2x18 1/2x35 3/8 \"",
+      "designText": "white/anchor/unlock function",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "10622070",
+    "name": "NORDLI",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 349.99,
+      "formattedPrice": "$349.99"
+    },
+    "rating": {
+      "average": 3.6,
+      "count": 8
+    },
+    "details": {
+      "itemMeasureReferenceText": "47 1/4x29 7/8 \"",
+      "designText": "anthracite",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "60593838",
+    "name": "RÅDMANSÖ",
+    "typeName": "5-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 299.99,
+      "formattedPrice": "$299.99"
+    },
+    "rating": {
+      "average": 4.4,
+      "count": 45
+    },
+    "details": {
+      "itemMeasureReferenceText": "27 1/2x18 7/8x52 \"",
+      "designText": "brown walnut effect",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "10574644",
+    "name": "STORKLINTA",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 79.99,
+      "formattedPrice": "$79.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 12
+    },
+    "details": {
+      "itemMeasureReferenceText": "19 5/8x18 7/8x20 7/8 \"",
+      "designText": "gray/green/with 2 drawers",
+      "isOnlineSellable": true,
+      "badge": "Limited edition"
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "40572832",
+    "name": "BRIMNES",
+    "typeName": "3-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 179.99,
+      "formattedPrice": "$179.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 787
+    },
+    "details": {
+      "itemMeasureReferenceText": "30 3/4x18 1/8x37 3/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "40561777",
+    "name": "GULLABERG",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 279.99,
+      "formattedPrice": "$279.99"
+    },
+    "rating": {
+      "average": 4.1,
+      "count": 49
+    },
+    "details": {
+      "itemMeasureReferenceText": "35x18 7/8x48 \"",
+      "designText": "white/anchor/unlock function",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "70590919",
+    "name": "STOREMOLLA",
+    "typeName": "3-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 379.99,
+      "formattedPrice": "$379.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 33
+    },
+    "details": {
+      "itemMeasureReferenceText": "36 5/8x19 5/8x35 7/8 \"",
+      "designText": "light grey-beige stained",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "10203610",
+    "name": "MALM",
+    "typeName": "Dressing table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 149.99,
+      "formattedPrice": "$149.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 1800
+    },
+    "details": {
+      "itemMeasureReferenceText": "47 1/4x16 1/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Makeup vanities & dressing tables",
+        "key": "20657"
+      }
+    ]
+  },
+  {
+    "id": "00572834",
+    "name": "SONGESAND",
+    "typeName": "3-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 149.99,
+      "formattedPrice": "$149.99"
+    },
+    "rating": {
+      "average": 2.9,
+      "count": 34
+    },
+    "details": {
+      "itemMeasureReferenceText": "32 1/4x31 7/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "10561670",
+    "name": "KILBERGET",
+    "typeName": "5-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 199.99,
+      "formattedPrice": "$199.99"
+    },
+    "rating": {
+      "average": 3.3,
+      "count": 33
+    },
+    "details": {
+      "itemMeasureReferenceText": "29 7/8x40 1/8 \"",
+      "designText": "white/anchor/unlock function",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "70576193",
+    "name": "HEMNES",
+    "typeName": "3-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 299.99,
+      "formattedPrice": "$299.99"
+    },
+    "rating": {
+      "average": 4.2,
+      "count": 20
+    },
+    "details": {
+      "itemMeasureReferenceText": "42 1/2x37 3/4 \"",
+      "designText": "white stain",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "70559297",
+    "name": "STORKLINTA",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 89.99,
+      "formattedPrice": "$89.99"
+    },
+    "rating": {
+      "average": 5,
+      "count": 1
+    },
+    "details": {
+      "itemMeasureReferenceText": "19 5/8x18 7/8x20 7/8 \"",
+      "designText": "dark brown oak effect/with 2 drawers",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "s09297488",
+    "name": "JONAXEL",
+    "typeName": "Storage combination",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 69.99,
+      "formattedPrice": "$69.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 120
+    },
+    "details": {
+      "itemMeasureReferenceText": "19 5/8x20 1/8x41 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Storage solution systems",
+        "key": "46052"
+      },
+      {
+        "name": "JONAXEL system",
+        "key": "45730"
+      },
+      {
+        "name": "JONAXEL combinations",
+        "key": "45732"
+      }
+    ]
+  },
+  {
+    "id": "40614629",
+    "name": "TONSTAD",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 349.99,
+      "formattedPrice": "$349.99"
+    },
+    "rating": {
+      "average": 4.2,
+      "count": 23
+    },
+    "details": {
+      "itemMeasureReferenceText": "47 1/4x18 1/2x35 7/8 \"",
+      "designText": "off-white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "60576179",
+    "name": "HAUGA",
+    "typeName": "8-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 379.99,
+      "formattedPrice": "$379.99"
+    },
+    "rating": {
+      "average": 3.7,
+      "count": 61
+    },
+    "details": {
+      "itemMeasureReferenceText": "54 3/8x41 \"",
+      "designText": "gray",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "80576296",
+    "name": "IDANÄS",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 399.99,
+      "formattedPrice": "$399.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 73
+    },
+    "details": {
+      "itemMeasureReferenceText": "63 3/4x19 5/8x37 3/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "50589870",
+    "name": "TARVA",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 349.99,
+      "formattedPrice": "$349.99"
+    },
+    "rating": {
+      "average": 2.9,
+      "count": 55
+    },
+    "details": {
+      "itemMeasureReferenceText": "59 1/2x36 1/4 \"",
+      "designText": "pine",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "30614620",
+    "name": "TONSTAD",
+    "typeName": "4-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 279.99,
+      "formattedPrice": "$279.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 7
+    },
+    "details": {
+      "itemMeasureReferenceText": "32 1/4x18 1/2x35 7/8 \"",
+      "designText": "off-white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "00614626",
+    "name": "TONSTAD",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 399.99,
+      "formattedPrice": "$399.99"
+    },
+    "rating": {
+      "average": 3.7,
+      "count": 57
+    },
+    "details": {
+      "itemMeasureReferenceText": "47 1/4x18 1/2x35 3/8 \"",
+      "designText": "oak veneer",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "00593450",
+    "name": "GULLABERG",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 349.99,
+      "formattedPrice": "$349.99"
+    },
+    "rating": {
+      "average": 3.6,
+      "count": 93
+    },
+    "details": {
+      "itemMeasureReferenceText": "66 1/8x18 7/8x39 3/8 \"",
+      "designText": "yellow",
+      "isOnlineSellable": true,
+      "badge": "Limited edition"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "80581523",
+    "name": "HAUGA",
+    "typeName": "3-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 149.99,
+      "formattedPrice": "$149.99"
+    },
+    "rating": {
+      "average": 4.1,
+      "count": 19
+    },
+    "details": {
+      "itemMeasureReferenceText": "27 1/2x18 1/8x33 1/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "10590903",
+    "name": "STOREMOLLA",
+    "typeName": "5-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 399.99,
+      "formattedPrice": "$399.99"
+    },
+    "rating": {
+      "average": 3.9,
+      "count": 25
+    },
+    "details": {
+      "itemMeasureReferenceText": "24 3/4x19 5/8x51 5/8 \"",
+      "designText": "light grey-beige stained",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "20569977",
+    "name": "KNARREVIK",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 14.99,
+      "formattedPrice": "$14.99"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 261
+    },
+    "details": {
+      "itemMeasureReferenceText": "16 1/2x13 1/4 \"",
+      "designText": "black",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "s19389152",
+    "name": "SMÅSTAD",
+    "typeName": "Bench with toy storage",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 99.99,
+      "formattedPrice": "$99.99"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 417
+    },
+    "details": {
+      "itemMeasureReferenceText": "35 3/8x20 1/2x18 7/8 \"",
+      "designText": "white/white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Baby & kids",
+        "key": "bc001"
+      },
+      {
+        "name": "Baby",
+        "key": "bc002"
+      },
+      {
+        "name": "Kids storage & organization",
+        "key": "18706"
+      },
+      {
+        "name": "SMÅSTAD system",
+        "key": "49140"
+      },
+      {
+        "name": "SMÅSTAD combinations",
+        "key": "49142"
+      }
+    ]
+  },
+  {
+    "id": "70572835",
+    "name": "SONGESAND",
+    "typeName": "4-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 199.99,
+      "formattedPrice": "$199.99"
+    },
+    "rating": {
+      "average": 3,
+      "count": 78
+    },
+    "details": {
+      "itemMeasureReferenceText": "32 1/4x40 1/2 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "40598097",
+    "name": "GODISHUS",
+    "typeName": "3-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 99.99,
+      "formattedPrice": "$99.99"
+    },
+    "rating": {
+      "average": 4.2,
+      "count": 33
+    },
+    "details": {
+      "itemMeasureReferenceText": "23 5/8x16 7/8x23 5/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Kids dressers & chest of drawers",
+        "key": "18708"
+      }
+    ]
+  },
+  {
+    "id": "50293722",
+    "name": "LOTE",
+    "typeName": "3-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 34.99,
+      "formattedPrice": "$34.99"
+    },
+    "rating": {
+      "average": 4,
+      "count": 287
+    },
+    "details": {
+      "itemMeasureReferenceText": "21 5/8x14 1/8x24 3/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "s79305098",
+    "name": "JONAXEL",
+    "typeName": "Storage combination",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 49.99,
+      "formattedPrice": "$49.99"
+    },
+    "rating": {
+      "average": 4.3,
+      "count": 129
+    },
+    "details": {
+      "itemMeasureReferenceText": "19 5/8x20 1/8x27 1/2 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Storage solution systems",
+        "key": "46052"
+      },
+      {
+        "name": "JONAXEL system",
+        "key": "45730"
+      },
+      {
+        "name": "JONAXEL combinations",
+        "key": "45732"
+      }
+    ]
+  },
+  {
+    "id": "30589871",
+    "name": "TARVA",
+    "typeName": "3-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 199.99,
+      "formattedPrice": "$199.99"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "details": {
+      "itemMeasureReferenceText": "29 7/8x36 1/4 \"",
+      "designText": "pine",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "40576298",
+    "name": "IDANÄS",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 379.99,
+      "formattedPrice": "$379.99"
+    },
+    "rating": {
+      "average": 4.4,
+      "count": 35
+    },
+    "details": {
+      "itemMeasureReferenceText": "33 1/8x19 5/8x53 1/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "50589078",
+    "name": "NORDLI",
+    "typeName": "4-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 249.99,
+      "formattedPrice": "$249.99"
+    },
+    "rating": {
+      "average": 2.7,
+      "count": 26
+    },
+    "details": {
+      "itemMeasureReferenceText": "31 1/2x20 7/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "30561155",
+    "name": "STORKLINTA",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 59.99,
+      "formattedPrice": "$59.99"
+    },
+    "rating": {
+      "average": 3.9,
+      "count": 19
+    },
+    "details": {
+      "itemMeasureReferenceText": "15 3/4x18 7/8x20 7/8 \"",
+      "designText": "white/with 1 drawer",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "10567568",
+    "name": "LILLBERGET",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 39.99,
+      "formattedPrice": "$39.99"
+    },
+    "rating": {
+      "average": 3.4,
+      "count": 26
+    },
+    "details": {
+      "itemMeasureReferenceText": "15 3/4x16 1/2x19 1/4 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "s39611448",
+    "name": "HAUGA",
+    "typeName": "Storage combination",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 438.99,
+      "formattedPrice": "$438.99"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "details": {
+      "itemMeasureReferenceText": "81 7/8x45 5/8 \"",
+      "designText": "gray",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Display & storage cabinets",
+        "key": "st003"
+      },
+      {
+        "name": "Cabinets, hutches & cupboards",
+        "key": "10409"
+      }
+    ]
+  },
+  {
+    "id": "10572824",
+    "name": "HAUGA",
+    "typeName": "2-drawer chest",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 99.99,
+      "formattedPrice": "$99.99"
+    },
+    "rating": {
+      "average": 4.4,
+      "count": 54
+    },
+    "details": {
+      "itemMeasureReferenceText": "19 5/8x18 1/8x26 3/4 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "80242627",
+    "name": "HEMNES",
+    "typeName": "2-drawer chest",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 149.99,
+      "formattedPrice": "$149.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 1332
+    },
+    "details": {
+      "itemMeasureReferenceText": "21 1/4x26 \"",
+      "designText": "white stain",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "90614617",
+    "name": "TONSTAD",
+    "typeName": "4-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 299.99,
+      "formattedPrice": "$299.99"
+    },
+    "rating": {
+      "average": 4.2,
+      "count": 20
+    },
+    "details": {
+      "itemMeasureReferenceText": "32 1/4x18 1/2x35 3/8 \"",
+      "designText": "oak veneer",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "70290459",
+    "name": "BRIMNES",
+    "typeName": "Dressing table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 99.99,
+      "formattedPrice": "$99.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 827
+    },
+    "details": {
+      "itemMeasureReferenceText": "27 1/2x16 1/2 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Makeup vanities & dressing tables",
+        "key": "20657"
+      }
+    ]
+  },
+  {
+    "id": "s59297141",
+    "name": "JONAXEL",
+    "typeName": "Storage combination",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 39.99,
+      "formattedPrice": "$39.99"
+    },
+    "rating": {
+      "average": 4.1,
+      "count": 102
+    },
+    "details": {
+      "itemMeasureReferenceText": "9 7/8x20 1/8x27 1/2 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Storage solution systems",
+        "key": "46052"
+      },
+      {
+        "name": "JONAXEL system",
+        "key": "45730"
+      },
+      {
+        "name": "JONAXEL combinations",
+        "key": "45732"
+      }
+    ]
+  },
+  {
+    "id": "80593837",
+    "name": "RÅDMANSÖ",
+    "typeName": "3-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 229.99,
+      "formattedPrice": "$229.99"
+    },
+    "rating": {
+      "average": 4.2,
+      "count": 59
+    },
+    "details": {
+      "itemMeasureReferenceText": "35 3/8x18 7/8x31 3/4 \"",
+      "designText": "brown walnut effect",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "40561782",
+    "name": "GULLABERG",
+    "typeName": "8-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 299.99,
+      "formattedPrice": "$299.99"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 11
+    },
+    "details": {
+      "itemMeasureReferenceText": "35x18 7/8x48 \"",
+      "designText": "white/anchor/unlock function",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "10581531",
+    "name": "HAUGA",
+    "typeName": "3-drawer dresser with shelf",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 179.99,
+      "formattedPrice": "$179.99"
+    },
+    "rating": {
+      "average": 4,
+      "count": 12
+    },
+    "details": {
+      "itemMeasureReferenceText": "27 1/2x18 1/8x45 5/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "30582445",
+    "name": "KALLAX",
+    "typeName": "Desk",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 79.99,
+      "formattedPrice": "$79.99"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 246
+    },
+    "details": {
+      "itemMeasureReferenceText": "43 3/4x15 3/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Desks & desk chairs",
+        "key": "fu004"
+      },
+      {
+        "name": "Desks & computer desks",
+        "key": "20649"
+      },
+      {
+        "name": "Desks for home",
+        "key": "20651"
+      }
+    ]
+  },
+  {
+    "id": "s09297134",
+    "name": "JONAXEL",
+    "typeName": "Storage combination",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 39.99,
+      "formattedPrice": "$39.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 169
+    },
+    "details": {
+      "itemMeasureReferenceText": "19 5/8x20 1/8x27 1/2 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Storage solution systems",
+        "key": "46052"
+      },
+      {
+        "name": "JONAXEL system",
+        "key": "45730"
+      },
+      {
+        "name": "JONAXEL combinations",
+        "key": "45732"
+      }
+    ]
+  },
+  {
+    "id": "90614523",
+    "name": "HAVSTA",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 399.99,
+      "formattedPrice": "$399.99"
+    },
+    "rating": {
+      "average": 4.2,
+      "count": 18
+    },
+    "details": {
+      "itemMeasureReferenceText": "47 5/8x18 1/2x35 \"",
+      "designText": "gray-beige",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "s19297138",
+    "name": "JONAXEL",
+    "typeName": "Storage combination",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 54.99,
+      "formattedPrice": "$54.99"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 86
+    },
+    "details": {
+      "itemMeasureReferenceText": "19 5/8x20 1/8x41 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Storage solution systems",
+        "key": "46052"
+      },
+      {
+        "name": "JONAXEL system",
+        "key": "45730"
+      },
+      {
+        "name": "JONAXEL combinations",
+        "key": "45732"
+      }
+    ]
+  },
+  {
+    "id": "10234942",
+    "name": "BRIMNES",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 79.99,
+      "formattedPrice": "$79.99"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 1157
+    },
+    "details": {
+      "itemMeasureReferenceText": "15 3/8x16 1/8x20 7/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "00603114",
+    "name": "GRÅFJÄLLET",
+    "typeName": "Wall-mounted bedside table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 29.99,
+      "formattedPrice": "$29.99"
+    },
+    "rating": {
+      "average": 4.1,
+      "count": 14
+    },
+    "details": {
+      "itemMeasureReferenceText": "16 1/2x11 3/8x12 1/4 \"",
+      "designText": "anthracite",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "30576294",
+    "name": "IDANÄS",
+    "typeName": "4-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 279.99,
+      "formattedPrice": "$279.99"
+    },
+    "rating": {
+      "average": 4.4,
+      "count": 107
+    },
+    "details": {
+      "itemMeasureReferenceText": "41x19 5/8x46 1/2 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "30589079",
+    "name": "NORDLI",
+    "typeName": "2-drawer chest",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 99.99,
+      "formattedPrice": "$99.99"
+    },
+    "rating": {
+      "average": 2.1,
+      "count": 20
+    },
+    "details": {
+      "itemMeasureReferenceText": "15 3/4x21 1/4 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "80485338",
+    "name": "PERJOHAN",
+    "typeName": "Stool with storage",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 49.99,
+      "formattedPrice": "$49.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 609
+    },
+    "details": {
+      "itemMeasureReferenceText": null,
+      "designText": "pine",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Tables & chairs",
+        "key": "fu002"
+      },
+      {
+        "name": "Stools",
+        "key": "22659"
+      }
+    ]
+  },
+  {
+    "id": "50219609",
+    "name": "TARVA",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 79.99,
+      "formattedPrice": "$79.99"
+    },
+    "rating": {
+      "average": 4.2,
+      "count": 206
+    },
+    "details": {
+      "itemMeasureReferenceText": "18 7/8x24 3/8 \"",
+      "designText": "pine",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "80486328",
+    "name": "GURSKEN",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 24.99,
+      "formattedPrice": "$24.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 237
+    },
+    "details": {
+      "itemMeasureReferenceText": "15 3/8x11 3/4 \"",
+      "designText": "light beige",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "30513763",
+    "name": "GLADOM",
+    "typeName": "Tray table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 24.99,
+      "formattedPrice": "$24.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 3165
+    },
+    "details": {
+      "itemMeasureReferenceText": "17 1/2x20 5/8 \"",
+      "designText": "dark gray-beige",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Tables & chairs",
+        "key": "fu002"
+      },
+      {
+        "name": "Accent tables",
+        "key": "10705"
+      },
+      {
+        "name": "Coffee tables",
+        "key": "10716"
+      }
+    ]
+  },
+  {
+    "id": "80593597",
+    "name": "RÅDMANSÖ",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 99.99,
+      "formattedPrice": "$99.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 44
+    },
+    "details": {
+      "itemMeasureReferenceText": "21 1/4x15 1/8x22 7/8 \"",
+      "designText": "brown walnut effect",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "80561153",
+    "name": "STORKLINTA",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 89.99,
+      "formattedPrice": "$89.99"
+    },
+    "rating": {
+      "average": 3,
+      "count": 2
+    },
+    "details": {
+      "itemMeasureReferenceText": "19 5/8x18 7/8x20 7/8 \"",
+      "designText": "oak effect/with 2 drawers",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "90388978",
+    "name": "VIKHAMMER",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 99.99,
+      "formattedPrice": "$99.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 201
+    },
+    "details": {
+      "itemMeasureReferenceText": "23 5/8x15 3/8 \"",
+      "designText": "black",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "70614519",
+    "name": "HAVSTA",
+    "typeName": "3-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 299.99,
+      "formattedPrice": "$299.99"
+    },
+    "rating": {
+      "average": 4.3,
+      "count": 14
+    },
+    "details": {
+      "itemMeasureReferenceText": "31 7/8x18 1/2x35 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "40334558",
+    "name": "EKET",
+    "typeName": "Cabinet",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 23,
+      "formattedPrice": "$23.00"
+    },
+    "rating": {
+      "average": 4.1,
+      "count": 893
+    },
+    "details": {
+      "itemMeasureReferenceText": "13 3/4x9 7/8x13 3/4 \"",
+      "designText": "dark gray",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Storage solution systems",
+        "key": "46052"
+      },
+      {
+        "name": "EKET storage system",
+        "key": "59283"
+      },
+      {
+        "name": "EKET cube shelves & cabinets",
+        "key": "59285"
+      }
+    ]
+  },
+  {
+    "id": "20556507",
+    "name": "BAGGBODA",
+    "typeName": "Side table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 79.99,
+      "formattedPrice": "$79.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 68
+    },
+    "details": {
+      "itemMeasureReferenceText": "28x19 5/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Tables & chairs",
+        "key": "fu002"
+      },
+      {
+        "name": "Accent tables",
+        "key": "10705"
+      },
+      {
+        "name": "End tables & side tables",
+        "key": "10717"
+      }
+    ]
+  },
+  {
+    "id": "50282177",
+    "name": "LACK",
+    "typeName": "Wall shelf",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 7.99,
+      "formattedPrice": "$7.99"
+    },
+    "rating": {
+      "average": 4,
+      "count": 1411
+    },
+    "details": {
+      "itemMeasureReferenceText": "11 3/4x10 1/4 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Shelving furniture",
+        "key": "st002"
+      },
+      {
+        "name": "Wall shelves",
+        "key": "10398"
+      },
+      {
+        "name": "Complete wall shelves",
+        "key": "20660"
+      }
+    ]
+  },
+  {
+    "id": "30570225",
+    "name": "GRÅFJÄLLET",
+    "typeName": "Dressing table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 129.99,
+      "formattedPrice": "$129.99"
+    },
+    "rating": {
+      "average": 4.1,
+      "count": 87
+    },
+    "details": {
+      "itemMeasureReferenceText": "39 3/8x16 1/2 \"",
+      "designText": "anthracite",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Makeup vanities & dressing tables",
+        "key": "20657"
+      }
+    ]
+  },
+  {
+    "id": "90480401",
+    "name": "KVISTBRO",
+    "typeName": "Storage table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 29.99,
+      "formattedPrice": "$29.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 1257
+    },
+    "details": {
+      "itemMeasureReferenceText": "17 3/8 \"",
+      "designText": "black",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Tables & chairs",
+        "key": "fu002"
+      },
+      {
+        "name": "Accent tables",
+        "key": "10705"
+      },
+      {
+        "name": "Coffee tables",
+        "key": "10716"
+      }
+    ]
+  },
+  {
+    "id": "s89612073",
+    "name": "HAUGA",
+    "typeName": "Storage combination",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 537.99,
+      "formattedPrice": "$537.99"
+    },
+    "rating": {
+      "average": 5,
+      "count": 1
+    },
+    "details": {
+      "itemMeasureReferenceText": "96 1/8x18 1/8x45 5/8 \"",
+      "designText": "gray",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Display & storage cabinets",
+        "key": "st003"
+      },
+      {
+        "name": "Cabinets, hutches & cupboards",
+        "key": "10409"
+      }
+    ]
+  },
+  {
+    "id": "s69555865",
+    "name": "SMÅSTAD / UPPFÖRA",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 390,
+      "formattedPrice": "$390.00"
+    },
+    "rating": {
+      "average": 3.2,
+      "count": 54
+    },
+    "details": {
+      "itemMeasureReferenceText": "23 5/8x25 5/8x53 1/2 \"",
+      "designText": "white/white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Baby & kids",
+        "key": "bc001"
+      },
+      {
+        "name": "Baby",
+        "key": "bc002"
+      },
+      {
+        "name": "Kids storage & organization",
+        "key": "18706"
+      },
+      {
+        "name": "SMÅSTAD system",
+        "key": "49140"
+      },
+      {
+        "name": "SMÅSTAD combinations",
+        "key": "49142"
+      }
+    ]
+  },
+  {
+    "id": "30620225",
+    "name": "IDANÄS",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 499.99,
+      "formattedPrice": "$499.99"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "details": {
+      "itemMeasureReferenceText": "63 3/4x19 5/8x37 3/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "20561151",
+    "name": "STORKLINTA",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 69.99,
+      "formattedPrice": "$69.99"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "details": {
+      "itemMeasureReferenceText": "15 3/4x18 7/8x20 7/8 \"",
+      "designText": "dark brown oak effect/with 1 drawer",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "30449908",
+    "name": "LACK",
+    "typeName": "Side table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 16.99,
+      "formattedPrice": "$16.99"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 3405
+    },
+    "details": {
+      "itemMeasureReferenceText": "21 5/8x21 5/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Tables & chairs",
+        "key": "fu002"
+      },
+      {
+        "name": "Accent tables",
+        "key": "10705"
+      },
+      {
+        "name": "End tables & side tables",
+        "key": "10717"
+      }
+    ]
+  },
+  {
+    "id": "s69329387",
+    "name": "EKET",
+    "typeName": "Wall cabinet with 2 drawers",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 82,
+      "formattedPrice": "$82.00"
+    },
+    "rating": {
+      "average": 4.2,
+      "count": 119
+    },
+    "details": {
+      "itemMeasureReferenceText": "13 3/4x13 3/4x13 3/4 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Storage solution systems",
+        "key": "46052"
+      },
+      {
+        "name": "EKET storage system",
+        "key": "59283"
+      },
+      {
+        "name": "EKET cube shelves & cabinets",
+        "key": "59285"
+      }
+    ]
+  },
+  {
+    "id": "20476520",
+    "name": "LIXHULT",
+    "typeName": "Cabinet",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 69,
+      "formattedPrice": "$69.00"
+    },
+    "rating": {
+      "average": 4.2,
+      "count": 254
+    },
+    "details": {
+      "itemMeasureReferenceText": "13 3/4x23 5/8 \"",
+      "designText": "metal/anthracite",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Display & storage cabinets",
+        "key": "st003"
+      },
+      {
+        "name": "Cabinets, hutches & cupboards",
+        "key": "10409"
+      }
+    ]
+  },
+  {
+    "id": "10539212",
+    "name": "TOLKNING",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 149.99,
+      "formattedPrice": "$149.99"
+    },
+    "rating": {
+      "average": 4.3,
+      "count": 68
+    },
+    "details": {
+      "itemMeasureReferenceText": "20 ½ \"",
+      "designText": "handmade",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "20561740",
+    "name": "GULLABERG",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 99.99,
+      "formattedPrice": "$99.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 45
+    },
+    "details": {
+      "itemMeasureReferenceText": "20 7/8x16 7/8x27 1/8 \"",
+      "designText": "with 1 drawer with shelf/white",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "70328669",
+    "name": "LIXHULT",
+    "typeName": "Cabinet",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 69,
+      "formattedPrice": "$69.00"
+    },
+    "rating": {
+      "average": 4.4,
+      "count": 390
+    },
+    "details": {
+      "itemMeasureReferenceText": "23 5/8x13 3/4 \"",
+      "designText": "metal/gray",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Display & storage cabinets",
+        "key": "st003"
+      },
+      {
+        "name": "Cabinets, hutches & cupboards",
+        "key": "10409"
+      }
+    ]
+  },
+  {
+    "id": "10620226",
+    "name": "IDANÄS",
+    "typeName": "6-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 479.99,
+      "formattedPrice": "$479.99"
+    },
+    "rating": {
+      "average": 1,
+      "count": 1
+    },
+    "details": {
+      "itemMeasureReferenceText": "33 1/8x19 5/8x53 1/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "60620224",
+    "name": "IDANÄS",
+    "typeName": "4-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 349.99,
+      "formattedPrice": "$349.99"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "details": {
+      "itemMeasureReferenceText": "41x19 5/8x46 1/2 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "s89612068",
+    "name": "HAUGA",
+    "typeName": "Storage combination",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 338.99,
+      "formattedPrice": "$338.99"
+    },
+    "rating": {
+      "average": 4.8,
+      "count": 4
+    },
+    "details": {
+      "itemMeasureReferenceText": "54 3/4x18 1/8x45 5/8 \"",
+      "designText": "gray",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Display & storage cabinets",
+        "key": "st003"
+      },
+      {
+        "name": "Cabinets, hutches & cupboards",
+        "key": "10409"
+      }
+    ]
+  },
+  {
+    "id": "20561764",
+    "name": "GULLABERG",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 99.99,
+      "formattedPrice": "$99.99"
+    },
+    "rating": {
+      "average": 4.4,
+      "count": 36
+    },
+    "details": {
+      "itemMeasureReferenceText": "15x15 3/4x29 1/2 \"",
+      "designText": "with 1 drawer with door/white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "30388981",
+    "name": "VIKHAMMER",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 99.99,
+      "formattedPrice": "$99.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 251
+    },
+    "details": {
+      "itemMeasureReferenceText": "23 5/8x15 3/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "70590924",
+    "name": "STOREMOLLA",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 199.99,
+      "formattedPrice": "$199.99"
+    },
+    "rating": {
+      "average": 4.3,
+      "count": 19
+    },
+    "details": {
+      "itemMeasureReferenceText": "19 5/8x19 5/8x28 3/8 \"",
+      "designText": "gray-brown stained",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "00430745",
+    "name": "NORDKISA",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 149.99,
+      "formattedPrice": "$149.99"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 532
+    },
+    "details": {
+      "itemMeasureReferenceText": "23 5/8x15 3/4 \"",
+      "designText": "bamboo",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "s79555860",
+    "name": "SMÅSTAD / UPPFÖRA",
+    "typeName": "3-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 255,
+      "formattedPrice": "$255.00"
+    },
+    "rating": {
+      "average": 3.9,
+      "count": 37
+    },
+    "details": {
+      "itemMeasureReferenceText": "23 5/8x25 5/8x29 7/8 \"",
+      "designText": "white white/with frame",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Baby & kids",
+        "key": "bc001"
+      },
+      {
+        "name": "Baby",
+        "key": "bc002"
+      },
+      {
+        "name": "Kids storage & organization",
+        "key": "18706"
+      },
+      {
+        "name": "SMÅSTAD system",
+        "key": "49140"
+      },
+      {
+        "name": "SMÅSTAD combinations",
+        "key": "49142"
+      }
+    ]
+  },
+  {
+    "id": "30492275",
+    "name": "ÄNGESBYN",
+    "typeName": "Storage table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 119.99,
+      "formattedPrice": "$119.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 58
+    },
+    "details": {
+      "itemMeasureReferenceText": "23 5/8 \"",
+      "designText": "black/pine light brown stained",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Tables & chairs",
+        "key": "fu002"
+      },
+      {
+        "name": "Accent tables",
+        "key": "10705"
+      },
+      {
+        "name": "Coffee tables",
+        "key": "10716"
+      }
+    ]
+  },
+  {
+    "id": "80488737",
+    "name": "VIHALS",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 39.99,
+      "formattedPrice": "$39.99"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 247
+    },
+    "details": {
+      "itemMeasureReferenceText": "14 5/8x14 5/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "80538209",
+    "name": "TONSTAD",
+    "typeName": "Desk",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 229.99,
+      "formattedPrice": "$229.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 65
+    },
+    "details": {
+      "itemMeasureReferenceText": "47 1/4x18 1/2 \"",
+      "designText": "off-white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Desks & desk chairs",
+        "key": "fu004"
+      },
+      {
+        "name": "Desks & computer desks",
+        "key": "20649"
+      },
+      {
+        "name": "Desks for home",
+        "key": "20651"
+      }
+    ]
+  },
+  {
+    "id": "40537179",
+    "name": "VITBJÖRN",
+    "typeName": "Storage unit with drawer",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 179.99,
+      "formattedPrice": "$179.99"
+    },
+    "rating": {
+      "average": 4.3,
+      "count": 16
+    },
+    "details": {
+      "itemMeasureReferenceText": "31 1/2x21 5/8x30 3/4 \"",
+      "designText": "white/red",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Kids dressers & chest of drawers",
+        "key": "18708"
+      }
+    ]
+  },
+  {
+    "id": "20200456",
+    "name": "HEMNES",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 129.99,
+      "formattedPrice": "$129.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 884
+    },
+    "details": {
+      "itemMeasureReferenceText": "18 1/8x13 3/4 \"",
+      "designText": "white stain",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "50572822",
+    "name": "HAUGA",
+    "typeName": "4-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 199.99,
+      "formattedPrice": "$199.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 26
+    },
+    "details": {
+      "itemMeasureReferenceText": "27 1/2x41 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "60598275",
+    "name": "BRIMNES",
+    "typeName": "Dressing table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 99.99,
+      "formattedPrice": "$99.99"
+    },
+    "rating": {
+      "average": 5,
+      "count": 3
+    },
+    "details": {
+      "itemMeasureReferenceText": "27 1/2x16 1/2 \"",
+      "designText": "gray",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Makeup vanities & dressing tables",
+        "key": "20657"
+      }
+    ]
+  },
+  {
+    "id": "80532009",
+    "name": "SKRUVBY",
+    "typeName": "Side table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 69.99,
+      "formattedPrice": "$69.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 192
+    },
+    "details": {
+      "itemMeasureReferenceText": "15 3/4x12 5/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Tables & chairs",
+        "key": "fu002"
+      },
+      {
+        "name": "Accent tables",
+        "key": "10705"
+      },
+      {
+        "name": "End tables & side tables",
+        "key": "10717"
+      }
+    ]
+  },
+  {
+    "id": "s19286413",
+    "name": "EKET",
+    "typeName": "Storage combination with legs",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 89,
+      "formattedPrice": "$89.00"
+    },
+    "rating": {
+      "average": 3.5,
+      "count": 101
+    },
+    "details": {
+      "itemMeasureReferenceText": "13 3/4x13 3/4x31 1/2 \"",
+      "designText": "white/white stained oak effect",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Storage solution systems",
+        "key": "46052"
+      },
+      {
+        "name": "EKET storage system",
+        "key": "59283"
+      },
+      {
+        "name": "EKET pre-designed combinations",
+        "key": "59284"
+      }
+    ]
+  },
+  {
+    "id": "00562788",
+    "name": "STORKLINTA",
+    "typeName": "Glass top",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 50,
+      "formattedPrice": "$50.00"
+    },
+    "rating": {
+      "average": 4.1,
+      "count": 44
+    },
+    "details": {
+      "itemMeasureReferenceText": "55 1/8x18 7/8 \"",
+      "designText": "clear",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "80430746",
+    "name": "SYVDE",
+    "typeName": "Dressing table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 199.99,
+      "formattedPrice": "$199.99"
+    },
+    "rating": {
+      "average": 4.8,
+      "count": 175
+    },
+    "details": {
+      "itemMeasureReferenceText": "39 1/2x19 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Makeup vanities & dressing tables",
+        "key": "20657"
+      }
+    ]
+  },
+  {
+    "id": "10569435",
+    "name": "GULLABERG",
+    "typeName": "Glass top",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 50,
+      "formattedPrice": "$50.00"
+    },
+    "rating": {
+      "average": 4.8,
+      "count": 14
+    },
+    "details": {
+      "itemMeasureReferenceText": "65 3/4x18 7/8 \"",
+      "designText": "clear",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "50613554",
+    "name": "PLÖJKER",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 89.99,
+      "formattedPrice": "$89.99"
+    },
+    "rating": {
+      "average": 3.7,
+      "count": 11
+    },
+    "details": {
+      "itemMeasureReferenceText": "16x16x20 \"",
+      "designText": "dark gray",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "30538198",
+    "name": "TONSTAD",
+    "typeName": "Desk",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 299.99,
+      "formattedPrice": "$299.99"
+    },
+    "rating": {
+      "average": 4.3,
+      "count": 53
+    },
+    "details": {
+      "itemMeasureReferenceText": "55 1/8x29 1/2 \"",
+      "designText": "oak veneer",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Desks & desk chairs",
+        "key": "fu004"
+      },
+      {
+        "name": "Desks & computer desks",
+        "key": "20649"
+      },
+      {
+        "name": "Desks for home",
+        "key": "20651"
+      }
+    ]
+  },
+  {
+    "id": "40578971",
+    "name": "TÅNEBRO",
+    "typeName": "Side table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 29.99,
+      "formattedPrice": "$29.99"
+    },
+    "rating": {
+      "average": 4.8,
+      "count": 109
+    },
+    "details": {
+      "itemMeasureReferenceText": "18 1/8 \"",
+      "designText": "indoor/outdoor/dark green",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Tables & chairs",
+        "key": "fu002"
+      },
+      {
+        "name": "Accent tables",
+        "key": "10705"
+      },
+      {
+        "name": "End tables & side tables",
+        "key": "10717"
+      }
+    ]
+  },
+  {
+    "id": "80483438",
+    "name": "ALEX",
+    "typeName": "Desk",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 249.99,
+      "formattedPrice": "$249.99"
+    },
+    "rating": {
+      "average": 4.4,
+      "count": 682
+    },
+    "details": {
+      "itemMeasureReferenceText": "52x22 7/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Desks & desk chairs",
+        "key": "fu004"
+      },
+      {
+        "name": "Desks & computer desks",
+        "key": "20649"
+      },
+      {
+        "name": "Desks for home",
+        "key": "20651"
+      }
+    ]
+  },
+  {
+    "id": "80569234",
+    "name": "HATTÅSEN",
+    "typeName": "Bedside table/shelf unit",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 24.99,
+      "formattedPrice": "$24.99"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 53
+    },
+    "details": {
+      "itemMeasureReferenceText": null,
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "40538206",
+    "name": "TONSTAD",
+    "typeName": "Desk",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 219.99,
+      "formattedPrice": "$219.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 26
+    },
+    "details": {
+      "itemMeasureReferenceText": "29 1/2x23 5/8 \"",
+      "designText": "oak veneer",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Desks & desk chairs",
+        "key": "fu004"
+      },
+      {
+        "name": "Desks & computer desks",
+        "key": "20649"
+      },
+      {
+        "name": "Desks for home",
+        "key": "20651"
+      }
+    ]
+  },
+  {
+    "id": "s69336359",
+    "name": "EKET",
+    "typeName": "Wall cabinet with glass door",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 55,
+      "formattedPrice": "$55.00"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 36
+    },
+    "details": {
+      "itemMeasureReferenceText": "13 3/4x13 3/4x13 3/4 \"",
+      "designText": "dark gray",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Storage solution systems",
+        "key": "46052"
+      },
+      {
+        "name": "EKET storage system",
+        "key": "59283"
+      },
+      {
+        "name": "EKET cube shelves & cabinets",
+        "key": "59285"
+      }
+    ]
+  },
+  {
+    "id": "20439472",
+    "name": "NORDKISA",
+    "typeName": "Dressing table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 179.99,
+      "formattedPrice": "$179.99"
+    },
+    "rating": {
+      "average": 4.4,
+      "count": 79
+    },
+    "details": {
+      "itemMeasureReferenceText": "29 7/8x18 1/2 \"",
+      "designText": "bamboo",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Makeup vanities & dressing tables",
+        "key": "20657"
+      }
+    ]
+  },
+  {
+    "id": "40488961",
+    "name": "HAUGA",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 49.99,
+      "formattedPrice": "$49.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 402
+    },
+    "details": {
+      "itemMeasureReferenceText": "15 5/8x14 \"",
+      "designText": "gray",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "00497806",
+    "name": "ÄNGESBYN",
+    "typeName": "Storage table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 89.99,
+      "formattedPrice": "$89.99"
+    },
+    "rating": {
+      "average": 4.8,
+      "count": 55
+    },
+    "details": {
+      "itemMeasureReferenceText": "16 7/8 \"",
+      "designText": "black/pine light brown stained",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Tables & chairs",
+        "key": "fu002"
+      },
+      {
+        "name": "Accent tables",
+        "key": "10705"
+      },
+      {
+        "name": "Coffee tables",
+        "key": "10716"
+      }
+    ]
+  },
+  {
+    "id": "40469439",
+    "name": "IDANÄS",
+    "typeName": "Glass top",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 50,
+      "formattedPrice": "$50.00"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 33
+    },
+    "details": {
+      "itemMeasureReferenceText": "63 3/4x19 5/8 \"",
+      "designText": "clear",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "30374413",
+    "name": "HEMNES",
+    "typeName": "Dressing table with mirror",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 249.99,
+      "formattedPrice": "$249.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 433
+    },
+    "details": {
+      "itemMeasureReferenceText": "39 3/8x19 5/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": "Best seller"
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Makeup vanities & dressing tables",
+        "key": "20657"
+      }
+    ]
+  },
+  {
+    "id": "70407360",
+    "name": "BJÖRKSNÄS",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 149.99,
+      "formattedPrice": "$149.99"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 372
+    },
+    "details": {
+      "itemMeasureReferenceText": "18 7/8x15 \"",
+      "designText": "birch",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "10473555",
+    "name": "ALEX",
+    "typeName": "Desk",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 199.99,
+      "formattedPrice": "$199.99"
+    },
+    "rating": {
+      "average": 4.4,
+      "count": 627
+    },
+    "details": {
+      "itemMeasureReferenceText": "39 3/8x18 7/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Desks & desk chairs",
+        "key": "fu004"
+      },
+      {
+        "name": "Desks & computer desks",
+        "key": "20649"
+      },
+      {
+        "name": "Desks for home",
+        "key": "20651"
+      }
+    ]
+  },
+  {
+    "id": "60384967",
+    "name": "HEMNES",
+    "typeName": "Dressing table with mirror",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 299.99,
+      "formattedPrice": "$299.99"
+    },
+    "rating": {
+      "average": 4.9,
+      "count": 15
+    },
+    "details": {
+      "itemMeasureReferenceText": "43 1/4x17 3/4 \"",
+      "designText": "black-brown",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Makeup vanities & dressing tables",
+        "key": "20657"
+      }
+    ]
+  },
+  {
+    "id": "30617572",
+    "name": "BLÄSTÅSEN",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 129.99,
+      "formattedPrice": "$129.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 7
+    },
+    "details": {
+      "itemMeasureReferenceText": "19 5/8x14 5/8x29 7/8 \"",
+      "designText": "gray-beige",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "80458815",
+    "name": "IDANÄS",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 199.99,
+      "formattedPrice": "$199.99"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 380
+    },
+    "details": {
+      "itemMeasureReferenceText": "18 1/2x15 3/4 \"",
+      "designText": "dark brown stained",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "70367444",
+    "name": "SONGESAND",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 89.99,
+      "formattedPrice": "$89.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 669
+    },
+    "details": {
+      "itemMeasureReferenceText": "16 1/2x15 3/4 \"",
+      "designText": "brown",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "70338041",
+    "name": "SETSKOG",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 49.99,
+      "formattedPrice": "$49.99"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 159
+    },
+    "details": {
+      "itemMeasureReferenceText": "17 3/4x13 3/4 \"",
+      "designText": "black",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "90483471",
+    "name": "HEMNES",
+    "typeName": "3-drawer dresser",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 179.99,
+      "formattedPrice": "$179.99"
+    },
+    "rating": {
+      "average": 4.2,
+      "count": 58
+    },
+    "details": {
+      "itemMeasureReferenceText": "22 7/8x31 1/8 \"",
+      "designText": "dark gray stained",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Storage & organization",
+        "key": "st001"
+      },
+      {
+        "name": "Dressers & storage drawers",
+        "key": "st004"
+      },
+      {
+        "name": "Dressers & chests of drawers",
+        "key": "10451"
+      }
+    ]
+  },
+  {
+    "id": "10469493",
+    "name": "SMUSSLA",
+    "typeName": "Bedside table/shelf unit",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 59.99,
+      "formattedPrice": "$59.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 141
+    },
+    "details": {
+      "itemMeasureReferenceText": null,
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Baby & kids",
+        "key": "bc001"
+      },
+      {
+        "name": "Baby",
+        "key": "bc002"
+      },
+      {
+        "name": "Nursery Furniture",
+        "key": "45780"
+      },
+      {
+        "name": "Toy storage",
+        "key": "20474"
+      },
+      {
+        "name": "Toy boxes & shelves",
+        "key": "700560"
+      }
+    ]
+  },
+  {
+    "id": "70567805",
+    "name": "STOMSÖ",
+    "typeName": "Wall-mounted bedside table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 69.99,
+      "formattedPrice": "$69.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 77
+    },
+    "details": {
+      "itemMeasureReferenceText": "14 1/8x11 3/8x7 7/8 \"",
+      "designText": "birch effect white/blue",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "50559298",
+    "name": "STORKLINTA",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 69.99,
+      "formattedPrice": "$69.99"
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "details": {
+      "itemMeasureReferenceText": "15 3/4x18 7/8x20 7/8 \"",
+      "designText": "oak effect/with 1 drawer",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "70299959",
+    "name": "TYSSEDAL",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 129.99,
+      "formattedPrice": "$129.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 195
+    },
+    "details": {
+      "itemMeasureReferenceText": "20 1/8x15 3/4 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "60340389",
+    "name": "BURVIK",
+    "typeName": "Side table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 44.99,
+      "formattedPrice": "$44.99"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 750
+    },
+    "details": {
+      "itemMeasureReferenceText": "15 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Tables & chairs",
+        "key": "fu002"
+      },
+      {
+        "name": "Accent tables",
+        "key": "10705"
+      },
+      {
+        "name": "End tables & side tables",
+        "key": "10717"
+      }
+    ]
+  },
+  {
+    "id": "20295930",
+    "name": "TINGBY",
+    "typeName": "Side table on casters",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 64.99,
+      "formattedPrice": "$64.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 809
+    },
+    "details": {
+      "itemMeasureReferenceText": "19 5/8x19 5/8 \"",
+      "designText": "white",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Tables & chairs",
+        "key": "fu002"
+      },
+      {
+        "name": "Accent tables",
+        "key": "10705"
+      },
+      {
+        "name": "End tables & side tables",
+        "key": "10717"
+      }
+    ]
+  },
+  {
+    "id": "80499397",
+    "name": "YTTERVÅG",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 149.99,
+      "formattedPrice": "$149.99"
+    },
+    "rating": {
+      "average": 3,
+      "count": 5
+    },
+    "details": {
+      "itemMeasureReferenceText": "18 1/2x16 1/8 \"",
+      "designText": "gray-brown",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "20570221",
+    "name": "GRÅFJÄLLET",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 49.99,
+      "formattedPrice": "$49.99"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 145
+    },
+    "details": {
+      "itemMeasureReferenceText": "17 3/4x14 1/8x23 1/4 \"",
+      "designText": "anthracite",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "80489322",
+    "name": "TONSTAD",
+    "typeName": "Nightstand",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 149.99,
+      "formattedPrice": "$149.99"
+    },
+    "rating": {
+      "average": 4.4,
+      "count": 130
+    },
+    "details": {
+      "itemMeasureReferenceText": "15 3/4x15 3/4x23 1/4 \"",
+      "designText": "oak veneer",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Beds & mattresses",
+        "key": "bm001"
+      },
+      {
+        "name": "Nightstands",
+        "key": "20656"
+      }
+    ]
+  },
+  {
+    "id": "40303444",
+    "name": "VITTSJÖ",
+    "typeName": "Laptop table",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 49.99,
+      "formattedPrice": "$49.99"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 117
+    },
+    "details": {
+      "itemMeasureReferenceText": "39 3/8x14 1/8 \"",
+      "designText": "white/glass",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Desks & desk chairs",
+        "key": "fu004"
+      },
+      {
+        "name": "Desks & computer desks",
+        "key": "20649"
+      },
+      {
+        "name": "Desks for home",
+        "key": "20651"
+      }
+    ]
+  },
+  {
+    "id": "90442824",
+    "name": "LOMMARP",
+    "typeName": "Desk",
+    "price": {
+      "currency": "USD",
+      "currentPrice": 169.99,
+      "formattedPrice": "$169.99"
+    },
+    "rating": {
+      "average": 4.2,
+      "count": 46
+    },
+    "details": {
+      "itemMeasureReferenceText": "35 3/8x21 1/4 \"",
+      "designText": "light beige",
+      "isOnlineSellable": true,
+      "badge": null
+    },
+    "categoryPath": [
+      {
+        "name": "Desks & desk chairs",
+        "key": "fu004"
+      },
+      {
+        "name": "Desks & computer desks",
+        "key": "20649"
+      },
+      {
+        "name": "Desks for home",
+        "key": "20651"
+      }
+    ]
+  }
+]
